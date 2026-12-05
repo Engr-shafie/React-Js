@@ -1,0 +1,15 @@
+import React from 'react';
+import { Link, useRouteError } from 'react-router-dom';
+
+const NotFound = () => {
+  const error = useRouteError();
+  return (
+    <div>
+      <h2>Error</h2>
+      <p>{error?.statusText || error?.message || 'Page does not exist.'}</p>
+      <Link to="/">Go back to Home</Link>
+    </div>
+  );
+};
+
+export default NotFound;

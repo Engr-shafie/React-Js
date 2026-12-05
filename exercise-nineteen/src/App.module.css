@@ -1,0 +1,148 @@
+
+.todoPage {
+  --bg-start: #ede9fe;
+  --bg-end: #e0e7ff;
+  --card-bg: #ffffff;
+  --btn-primary: #7c3aed;
+  --btn-primary-hover: #6d28d9;
+
+  min-height: 100vh;
+  padding: 3rem 1rem;
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+  background: linear-gradient(135deg, var(--bg-start), var(--bg-end));
+  font-family: system-ui, -apple-system, sans-serif;
+}
+
+.card {
+  width: 100%;
+  max-width: 28rem;
+  background-color: var(--card-bg);
+  border-radius: 0.75rem;
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+  overflow: hidden;
+}
+
+.cardContent {
+  padding: 2rem;
+}
+
+.title {
+  font-size: 1.875rem;
+  font-weight: 700;
+  text-align: center;
+  margin-top: 0;
+  margin-bottom: 2rem;
+  color: #1f2937;
+}
+
+.form {
+  margin-bottom: 1.5rem;
+}
+
+.inputGroup {
+  display: flex;
+  gap: 0.5rem;
+}
+
+.input {
+  flex: 1;
+  padding: 0.5rem 1rem;
+  border: 1px solid #d1d5db;
+  border-radius: 0.5rem;
+  color: #374151;
+  font-size: 1rem;
+  outline: none;
+  transition: box-shadow 0.15s, border-color 0.15s;
+}
+
+.input:focus {
+  border-color: transparent;
+  box-shadow: 0 0 0 2px #a855f7;
+}
+
+.addBtn {
+  background-color: var(--btn-primary);
+  padding: 0.5rem 1.5rem;
+  color: #ffffff;
+  font-weight: 600;
+  border: none;
+  border-radius: 0.5rem;
+  cursor: pointer;
+  transition: background-color 0.15s;
+}
+
+.addBtn:hover {
+  background-color: var(--btn-primary-hover);
+}
+
+.addBtn:focus {
+  outline: none;
+  box-shadow: 0 0 0 2px #ffffff, 0 0 0 4px #a855f7;
+}
+
+.todoList {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.todoItem {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 0.875rem;
+  background-color: #f9fafb;
+  border-radius: 0.5rem;
+  transition: background-color 0.15s;
+}
+
+.todoItem:hover {
+  background-color: #f3f4f6;
+}
+
+.checkbox {
+  height: 1.25rem;
+  width: 1.25rem;
+  border-radius: 0.25rem;
+  border: 1px solid #d1d5db;
+  accent-color: #7c3aed;
+  cursor: pointer;
+}
+
+.todoText {
+  flex: 1;
+  color: #374151;
+}
+
+.completed {
+  color: #9ca3af;
+  text-decoration: line-through;
+}
+
+.deleteBtn {
+  opacity: 0;
+  padding: 0.25rem 0.5rem;
+  font-size: 0.875rem;
+  font-weight: 500;
+  color: #dc2626;
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  transition: opacity 0.15s, color 0.15s;
+}
+
+.todoItem:hover .deleteBtn {
+  opacity: 1;
+}
+
+.deleteBtn:hover {
+  color: #b91c1c;
+}
+
+.emptyText {
+  text-align: center;
+  color: #6b7280;
+  margin-top: 1.5rem;
+}
